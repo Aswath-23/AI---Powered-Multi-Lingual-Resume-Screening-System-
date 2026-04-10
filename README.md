@@ -38,7 +38,7 @@
 
 ## ⚙️ Installation
 
-```
+
 ### Create Virtual Environment
 
 ```
